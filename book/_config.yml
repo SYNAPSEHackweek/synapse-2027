@@ -1,5 +1,5 @@
 title: SYNAPSE-2027 Hackweek
-author: OCB (content), UW/eScience Institute (template)
+author: NASA (content), UW/eScience Institute (template)
 logo: img/Nexus_logo.png
 only_build_toc_files: false
 parse:
@@ -59,4 +59,4 @@ html:
   use_edit_page_button: true
   use_issues_button: true
   use_repository_button: true
-  favicon: "https://web.whoi.edu/ocb/wp-content/uploads/sites/43/builder-favicon/4dYqnNNS.ico"
+  #favicon: "https://web.whoi.edu/ocb/wp-content/uploads/sites/43/builder-favicon/4dYqnNNS.ico"
