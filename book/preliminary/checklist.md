@@ -45,22 +45,22 @@ If you do not already have a GitHub account, sign up at https://github.com.
 You will need to answer a few required questions in the following dialogs.
 Be sure to save your username and password somewhere for use during the hackweek.
 
-## CryoCloud
+## StratusGeo
 
-We are partnering with {term}`CryoCloud`, which is a {term}`JupyterHub` built for NASA Cryosphere and Earth science communities.
+We are partnering with {term}`StratusGeo`, which is a {term}`JupyterHub` built for NASA Earth science communities.
 All that is required to write and run code on this web platform is a browser and a {term}`GitHub` account for authentication.
-Please follow these instructions which will guide you through gaining access to the CryoCloud.
+Please follow these instructions which will guide you through gaining access to the StratusGeo.
 
-1. Fill out the [Getting started with CryoCloud] form to provide your GitHub username and other information to get you on the hub.
+1. Fill out the [Getting started with StratusGeo] form to provide your GitHub username and other information to get you on the hub.
    The "Award Number" was sent in a welcome email.
 
-2. A day or two after registering, you will receive an invite to the `CyroCloudUsers` team [within the CryoCloud organization].
+2. A day or two after registering, you will receive an invite to the `StratusGeoUsers` team within the StratusGeo organization.
    This will be an email from GitHub at the email you linked to your GitHub profile.
    ***Accept this invitation within 7 days, before it becomes invalid.***
-   `CyroCloudUsers` team membership provides you with access to the CryoCloud.
+   `StratusGeoUsers` team membership provides you with access to the StratusGeo.
    You will be invited to join our Slack Workspace at the same time.
 
-3. Browse over to the [CryoCloud JupyterHub] to confirm access. You will need your GitHub username and password to sign on.
+3. Browse over to the [StratusGeo JupyterHub] to confirm access. You will need your GitHub username and password to sign on.
 
 Feel free to choose and start a server.
 To shut a server down when you are done exploring, please navigate to `File` > `Hub Control Panel` and click the `Stop my Server` button.
@@ -70,19 +70,8 @@ If you forget this step, the server will shut down automatically after 90 min of
 
 ## Slack
 
-You will receive a Slack Workspace invite after you sign up for CryoCloud.
-Add yourself to the `#pace_hackweek` channel at {{ slack_workspace_url }} to join the community, get updates, develop project ideas, and ask questions.
-
-## Nerd Nite
-
-On the evening of Wednesday, August 6{sup}`th`, we will be hosting "Nerd Nite".
-This will be an informal and fun atmosphere, where mentors and participants can give entertaining presentations on anything even remotely related to PACE.
-The goal is to combine education with entertainment and include opportunities for audience participation.
-Keep it under 15 minutes, and leave time for questions.
-We encourage the use of slides, videos, music, inflatables, or other perceptual aids to enhance their presentations.
-
-Feel free to get creative!
-You might play music, share interesting or funny fieldwork stories, perform an interpretive dance, lead a game, or do a stand-up comedy routine.
+You will receive a Slack Workspace invite after you sign up for StratusGeo.
+Add yourself to the `#synapse_hackweek` channel at {{ slack_workspace_url }} to join the community, get updates, develop project ideas, and ask questions.
 
 ## Review Material
 
@@ -94,10 +83,9 @@ There is way more than one-week’s worth of information about PACE! We suggest 
 
 
 [Earthdata login]: https://urs.earthdata.nasa.gov/
-[CryoCloud]: https://book.cryointhecloud.com/intro.html
-[within the CryoCloud organization]: https://github.com/orgs/CryoInTheCloud/teams
-[Getting started with CryoCloud]: https://forms.gle/d8oP1gp9YikS2ixM8
-[CryoCloud JupyterHub]: https://hub.cryointhecloud.com/
+[StratusGeo]: https://book.stratusgeo.org/
+[Getting started with StratusGeo]: https://docs.google.com/forms/d/e/1FAIpQLScb2B5LRy7qU9qDfUp5a51n87sumOxivXbQhc02wFX_FxEbXg/viewform
+[StratusGeo JupyterHub]: https://hub.stratusgeo.org/hub/login
 [2022 training course]: https://www.us-ocb.org/pace-mission-training-activity/
 [2024 hackweek]: https://pacehackweek.github.io/pace-2024/intro.html
 [group work dynamic]: https://www.youtube.com/watch?v=kvFtrC2VwDA
