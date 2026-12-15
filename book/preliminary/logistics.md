@@ -24,7 +24,7 @@
 * Expenses for housing are the responsibility of the participants and their home institution. 
 * Rooms can be booked through the MCC. Reservations must be made by calling Hotel Reservations at (410) 859 - 5700 and identifying yourself as **NASA Goddard Space Flight Center.** 
 * A block of 10 rooms are currently being held and must be booked by July 12, 2027. 
-* Rates are single occupancy rate - $185.99 and Double Occupancy rate of $247.00. These rates will be honored for the dates of 8/02/2027 - 08/06/2027. 
+* Rates are single occupancy rate of $185.99 and Double Occupancy rate of $247.00. These rates will be honored for the dates of 8/02/2027 - 08/06/2027. 
 * Rooms can still be booked after the deadline depending upon availability. (may be a different rate after the deadline, TBD).
 * Rates are per room, per night, plus 6% MD State Sales Tax and 8% County Occupancy Tax (14% total.)
 * Rate includes: 
