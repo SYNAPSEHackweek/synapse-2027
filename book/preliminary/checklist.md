@@ -68,6 +68,14 @@ We ask you to do this on every use because keeping a session active uses AWS res
 If you forget this step, the server will shut down automatically after 90 min of no use.
 *To save our community money, when you are finished working for the day it is really helpful for you to manually stop your server before logging out of your JupyterHub session.*
 
+:class: warning
+
+When you get to the "Server Options" page after logging in at {{ jupyterhub_url }}, you can select 'StratusGeo Python Image', which is a cryo-geo-ocean environment maintained by the StratusGeo team. Other environments are also available, so feel free to explore the options and choose the one that best suits your needs.
+
+
+![server_options](../img/server_options.png)
+
+
 ## Slack
 
 You will receive a Slack Workspace invite after you sign up for StratusGeo.
