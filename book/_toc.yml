@@ -23,8 +23,8 @@ parts:
 - caption: Projects
   chapters:
     - file: projects/overview
-#     - file: projects/list-of-projects
-    - file: projects/satellite_data_availability
+    - file: projects/data-products-availability
+    - file: projects/goals-and-deliverables
 - caption: Reference
   chapters:
     - file: reference/glossary
