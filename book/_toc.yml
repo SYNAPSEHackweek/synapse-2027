@@ -12,6 +12,7 @@ parts:
   chapters:
     - file: preliminary/logistics
     - file: preliminary/checklist
+    - file: preliminary/data-products-and-availability
     - file: preliminary/certificate-of-completion
     - file: preliminary/code-of-conduct
 - caption: Presentations
@@ -24,7 +25,6 @@ parts:
 - caption: Projects
   chapters:
     - file: projects/overview
-    - file: projects/data-products-availability
     - file: projects/goals-and-deliverables
 - caption: Reference
   chapters:
