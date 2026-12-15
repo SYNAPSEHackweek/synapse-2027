@@ -11,7 +11,7 @@ tabs:
     time: "8:30"
     leads:
     - Anna Windle
-  - title: Science Lecture
+  - title: Presentation
     description: NASA Earth Action and NASA Earth Science to Action Strategy
     time: "9:00"
     leads:
@@ -37,7 +37,7 @@ tabs:
   - title: Lunch
     #description: "@ True Grits"
     time: "12:00"
-  #- title: Group Projects
+  - title: Group Projects
     #description: Orientation & Project Pitches
     #time: "13:00"
   - title: Break
@@ -61,30 +61,30 @@ tabs:
   date: Tuesday
   contents:
   - title: Breakfast
-    description: "@ True Grits"
+    #description: "@ True Grits"
     time: "Opens @ 7:30"
   - title: Warm-up
     description: Announcements & Group Check-in
     time: "8:30"
-  - title: Science Lecture
-    description: "Biodiversity from sPACE: insights from ecological theory"
+  - title: Presentation
+    description: "NASA Multisource Integrated Observatory"
     time: "9:00"
     leads:
-    - Kelsey Bisson
+    - Cecile Rousseaux
   - title: Break
     description: Coffee & Tea
     time: "9:45"
-  - title: Code Tutorial
-    description: Collaborative Coding, for Science!
-    time: "10:00"
-    leads:
-    - Eli Holmes
-    - Ian Carroll
+  #- title: Code Tutorial
+    #description: Collaborative Coding, for Science!
+    #time: "10:00"
+    #leads:
+    #- Eli Holmes
+    #- Ian Carroll
   - title: Group Projects
     description: Work Time
     time: "10:45"
   - title: Lunch
-    description: "@ True Grits"
+    #description: "@ True Grits"
     time: "12:00"
   - title: Group Projects
     description: Work Time
@@ -95,49 +95,49 @@ tabs:
   - title: Group Projects
     description: Work Time
     time: "14:45"
-  - title: Code Demo
-    description: Matchups of in-situ Data With Satellite Data
-    time: "15:45"
-    leads:
-    - James Allen
-    - Riley Blocker
+  #- title: Code Demo
+    #description: Matchups of in-situ Data With Satellite Data
+    #time: "15:45"
+    #leads:
+    #- James Allen
+    #- Riley Blocker
   - title: Break
     description: Free Time
     time: "16:30"
   - title: Dinner
-    description: "@ True Grits"
+    #description: "@ True Grits"
     time: "Closes @ 18:30"
-  - title: Evening Activity
-    description: Fireside Chat with NASA Program Managers
-    time: "18:30"
+  #- title: Evening Activity
+    #description: Fireside Chat with NASA Program Managers
+    #time: "18:30"
 - title: Day 3
   date: Wednesday
   contents:
   - title: Breakfast
-    description: "@ True Grits"
+    #description: "@ True Grits"
     time: "Opens @ 7:30"
   - title: Warm-up
     description: Announcements & Group Check-in
     time: "8:30"
-  - title: Science Lecture
-    description: "When will a cloud start raining? PACE polarimetric cloud products may have the answer"
+  - title: Presentation
+    description: "Responsible use of AI"
     time: "9:00"
     leads:
-    - Brent McBride
+    - Ian? Tasha?
   - title: Break
     description: Coffee & Tea
     time: "9:45"
-  - title: Code Tutorial
-    description: SeaDAS Processing Tools
-    time: "10:00"
-    leads:
-    - Anna Windle
-    - Carina Poulin
+  #- title: Code Tutorial
+    #description: SeaDAS Processing Tools
+    #time: "10:00"
+    #leads:
+    #- Anna Windle
+    #- Carina Poulin
   - title: Group Projects
     description: Work Time
     time: "10:45"
   - title: Lunch
-    description: "@ True Grits"
+    #description: "@ True Grits"
     time: "12:00"
   - title: Group Projects
     description: Work Time
@@ -148,45 +148,45 @@ tabs:
   - title: Group Projects
     description: Work Time
     time: "14:45"
-  - title: Code Demo
-    description: Rayleigh Correction for PACE by Machine Learning
-    time: "15:45"
-    leads:
-    - Pengwang Zhai
-    - Kamal Aryal
+  #- title: Code Demo
+    #description: Rayleigh Correction for PACE by Machine Learning
+    #time: "15:45"
+    #leads:
+    #- Pengwang Zhai
+    #- Kamal Aryal
   - title: Break
     description: Free Time
     time: "16:30"
   - title: Dinner
-    description: Crab Feast @ Patapsco Valley State Park
+    #description: Crab Feast @ Patapsco Valley State Park
     time: "17:00"
 - title: Day 4
   date: Thursday
   contents:
   - title: Breakfast
-    description: "@ True Grits"
+    #description: "@ True Grits"
     time: "Opens @ 7:30"
   - title: Warm-up
     description: Announcements & Group Check-in
     time: "8:30"
-  - title: Science Lecture
-    description: "Will PACE aerosol products answer the questions surrounding aerosols in climate change?"
+  - title: Presentation
+    description: "Open Science Data Best Practices"
     time: "9:00"
     leads:
-    - Lorraine Remer
+    - TBD
   - title: Break
     description: Coffee & Tea
     time: "9:45"
-  - title: Code Tutorial
-    description: Distributed Processing
-    time: "10:00"
-    leads:
-    - Ian Carroll
+  #- title: Code Tutorial
+    #description: Distributed Processing
+    #time: "10:00"
+    #leads:
+    #- Ian Carroll
   - title: Group Projects
     description: Work Time
     time: "10:45"
   - title: Lunch
-    description: "@ True Grits"
+    #description: "@ True Grits"
     time: "12:00"
   - title: Group Projects
     description: Work Time
@@ -197,43 +197,43 @@ tabs:
   - title: Group Projects
     description: Work Time
     time: "14:45"
-  - title: Code Demo
-    description: Data Products from Multi-Angle Polarimeters
-    time: "15:45"
-    leads:
-    - Sean Foley
-    - Meng Gao
+  #- title: Code Demo
+    #description: Data Products from Multi-Angle Polarimeters
+    #time: "15:45"
+    #leads:
+    #- Sean Foley
+    #- Meng Gao
   - title: Break
     description: Free Time
     time: "16:30"
   - title: Dinner
-    description: "@ True Grits"
+    #description: "@ True Grits"
     time: "Closes @ 18:30"
-  - title: Evening Activity
-    description: Nerd Nite
-    time: "18:30"
+  #- title: Evening Activity
+    #description: Nerd Nite
+    #time: "18:30"
 - title: Day 5
   date: Friday
   contents:
   - title: Breakfast
-    description: "@ True Grits"
+    #description: "@ True Grits"
     time: "Opens @ 7:30"
   - title: Warm-up
     description: Announcements & Group Check-in
     time: "8:30"
-  - title: Science Lecture
-    description: "PACE Terrestrial Products&mdash;a New View of Ecosystem Traits, Phenology, and Function"
+  - title: Presentation
+    description: "TBD"
     time: "9:00"
     leads:
-    - Fred Huemmrich 
+    - TBD
   - title: Break
     description: Coffee & Tea
     time: "9:45"
-  - title: Code Demo
-    description: Environments for Reusable Projects
-    time: "10:00"
-    leads:
-    - Eli Holmes
+  #- title: Code Demo
+    #description: Environments for Reusable Projects
+    #time: "10:00"
+    #leads:
+    #- Eli Holmes
   - title: Group Projects
     description: Work Time
     time: "10:45"
@@ -253,8 +253,8 @@ tabs:
     description: Presentations
     time: "14:45"
   - title: Dinner
-    description: "@ True Grits"
+    #description: "@ True Grits"
     time: "Closes @ 18:30"
-  - title: Evening Activity
-    description: Trivia
-    time: "18:30"
+  #- title: Evening Activity
+    #description: Trivia
+    #time: "18:30"
