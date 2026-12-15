@@ -1,8 +1,4 @@
-# What to Expect
-
-The SYNAPSE Hackweek focuses on hands-on, experiential learning, with participants engaging in extended periods of small-group work.
-
-## Logistics
+# Logistics
 
 ### Internet Access
 
