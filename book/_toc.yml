@@ -15,7 +15,7 @@ parts:
     - file: preliminary/code-of-conduct
 - caption: Presentations
   chapters:
-    - file: presentations/orientation
+    - file: presentations/pre-event-orientation
     - file: presentations/lectures
       title: Science
     - file: presentations/notebooks
