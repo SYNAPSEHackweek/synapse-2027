@@ -10,7 +10,7 @@ parts:
     title: Team
 - caption: Preparation
   chapters:
-    - file: preliminary/what-to-expect
+    - file: preliminary/logistics
     - file: preliminary/checklist
     - file: preliminary/code-of-conduct
 - caption: Presentations
