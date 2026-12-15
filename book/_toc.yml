@@ -12,6 +12,7 @@ parts:
   chapters:
     - file: preliminary/logistics
     - file: preliminary/checklist
+    - file: preliminary/certificate-of-completion
     - file: preliminary/code-of-conduct
 - caption: Presentations
   chapters:
