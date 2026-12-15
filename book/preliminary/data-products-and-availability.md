@@ -26,7 +26,7 @@ Resources:
 * [GPM Website](https://gpm.nasa.gov/)
 * Cookbook/repo/notebooks?
 
-## ICESat2
+## ICESat-2
 The [Ice, Cloud, and Land Elevation Satellite-2 (ICESat-2) mission](https://www.earthdata.nasa.gov/data/platforms/space-based-platforms/icesat-2) advances space-based laser altimetry through its Advanced Topographic Laser Altimeter System (ATLAS), which uses photon-counting technology to measure Earth's surface elevation with exceptional precision. Its six laser beams enable highly detailed measurements of ice sheets, glaciers, sea ice, land surfaces, and vegetation structure. This innovative approach provides unprecedented insight into how Earth's elevation and surface features change over time, supporting long-term monitoring of climate-driven changes
 
 ICESat-2 supports applications in cryosphere monitoring, glacier and ice-sheet mass-change research, sea-level rise assessments, sea-ice monitoring, and forest canopy and vegetation studies. Additional applications include coastal mapping, inland water and reservoir monitoring, flood and drought assessment, bathymetry, and infrastructure and ecosystem research. Its elevation measurements also support land-use planning, natural resource management, and environmental decision-making
