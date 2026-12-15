@@ -42,7 +42,7 @@ sponsors:
   organizations:
   - name: NASA Earth Action
     website: https://science.nasa.gov/earth-science/earth-action/
-    #logo_url: https://web.whoi.edu/ocb/wp-content/uploads/sites/43/2015/06/nasa.png
+    logo_url: https://web.whoi.edu/ocb/wp-content/uploads/sites/43/2015/06/nasa.png
 footer:
   social:
   - icon: github
