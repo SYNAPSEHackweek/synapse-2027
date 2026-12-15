@@ -8,20 +8,18 @@
 
 ```{admonition} Preparation
 :class: attention
-Monitor the [logistics] page for information you need to know for a successful hackweek and complete the [checklist]!
+Monitor the [logistics] page for information you need to know for a successful hackweek and complete the [checklist]! 
 ```
 
 ```{admonition} Presentations
 :class: info
-Find all the [science] lectures and [code] resources for the hackweek as they become available.
-Lectures provide scientific inspiration for all things PACE.
-Code resources include Jupyter Notebooks that are either led as a tutorial, shown as a demo, or available for independent study.
+Find all the [presentations] and [code] resources for the hackweek as they become available.
 ```
 
 ```{admonition} Projects
 :class: note
 Participants work collaboratively during the hackweek on group projects.
-Read more about the teams and results on our [projects] page.
+Read more about the goals and deliverables on our [projects] page.
 ```
 
 ```{admonition} Quick Links
@@ -33,6 +31,6 @@ Read more about the teams and results on our [projects] page.
 
 [logistics]: preliminary/logistics
 [checklist]: preliminary/checklist
-[science]: presentations/lectures
+[presentations]: presentations/lectures
 [code]: presentations/notebooks
 [projects]: projects/overview
