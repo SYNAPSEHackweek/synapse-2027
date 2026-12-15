@@ -11,8 +11,8 @@ parts:
 - caption: Preparation
   chapters:
     - file: preliminary/what-to-expect
-    - file: preliminary/code-of-conduct
     - file: preliminary/checklist
+    - file: preliminary/code-of-conduct
 - caption: Presentations
   chapters:
     - file: presentations/orientation
