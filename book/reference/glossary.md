@@ -1,22 +1,11 @@
 # Glossary
 
 ```{glossary}
-[Binder](https://mybinder.org)
-  A free, public service for running reproducible interactive computing
-  environments. Binder is a 100% open source infrastructure that is run by
-  members of the Jupyter community. The underlying technology behind the Binder
-  project is BinderHub.
-
-[BinderHub](https://binderhub.readthedocs.io)
-  The underlying technology of mybinder.org, BinderHub is an open source tool
-  that utilizes a JupyterHub`= in order to provide live, reproducible
-  interactive computing environments that users define on GitHub.
-
 [Conda](https://docs.conda.io)
   Package, dependency and environment management for any language—Python, R,
   Ruby, Lua, Scala, Java, JavaScript, C/ C++, FORTRAN, and more.
 
-[CryoCloud](https://book.cryointhecloud.com/)
+[StratusGeo](https://book.stratusgeo.org/)
   A NASA-supported community and cloud platform built in partnership with the
   International Interactive Computing Collaboration (2i2c) and designed to advance
   collaborative, data-intensive Earth science across all disciplines.
