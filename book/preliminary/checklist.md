@@ -63,38 +63,28 @@ Please follow these instructions which will guide you through gaining access to 
 3. Browse over to the [StratusGeo JupyterHub] to confirm access. You will need your GitHub username and password to sign on.
 
 Feel free to choose and start a server.
+
+When you get to the "Server Options" page after logging in at https://hub.stratusgeo.org/hub/login, you can select 'StratusGeo Python Image', which is a cryo-geo-ocean environment maintained by the StratusGeo team. Other environments are also available, so feel free to explore the options and choose the one that best suits your needs.
+
+![server_options](../img/server_options.png)
+
+
 To shut a server down when you are done exploring, please navigate to `File` > `Hub Control Panel` and click the `Stop my Server` button.
 We ask you to do this on every use because keeping a session active uses AWS resources that are billed per time of use.
 If you forget this step, the server will shut down automatically after 90 min of no use.
 *To save our community money, when you are finished working for the day it is really helpful for you to manually stop your server before logging out of your JupyterHub session.*
 
-:class: warning
-
-When you get to the "Server Options" page after logging in at {{ jupyterhub_url }}, you can select 'StratusGeo Python Image', which is a cryo-geo-ocean environment maintained by the StratusGeo team. Other environments are also available, so feel free to explore the options and choose the one that best suits your needs.
-
-
-![server_options](../img/server_options.png)
-
-
 ## Slack
 
 You will receive a Slack Workspace invite after you sign up for StratusGeo.
-Add yourself to the `#synapse_hackweek` channel at {{ slack_workspace_url }} to join the community, get updates, develop project ideas, and ask questions.
+Add yourself to the `#synapse_hackweek` channel to join the community, get updates, develop project ideas, and ask questions.
 
 ## Review Material
-
-There is way more than one-week’s worth of information about PACE! We suggest reviewing some of the following material before the hackweek:
-* videos and slides from the [2022 training course]
-* videos and tutorials from the [2024 hackweek]
-* video on [group work dynamic] from the 2024 hackweek
-* the [Ocean Color Help Hub] collection of tutorials and videos
+Please review the material on the [Projects page] before the hackweek, including the ____. 
 
 
 [Earthdata login]: https://urs.earthdata.nasa.gov/
 [StratusGeo]: https://book.stratusgeo.org/
 [Getting started with StratusGeo]: https://docs.google.com/forms/d/e/1FAIpQLScb2B5LRy7qU9qDfUp5a51n87sumOxivXbQhc02wFX_FxEbXg/viewform
 [StratusGeo JupyterHub]: https://hub.stratusgeo.org/hub/login
-[2022 training course]: https://www.us-ocb.org/pace-mission-training-activity/
-[2024 hackweek]: https://pacehackweek.github.io/pace-2024/intro.html
-[group work dynamic]: https://www.youtube.com/watch?v=kvFtrC2VwDA
-[Ocean Color Help Hub]: https://oceancolor.gsfc.nasa.gov/resources/docs/tutorials/
+[Projects page]: https://synapsehackweek.github.io/synapse-2027/projects/overview.html
