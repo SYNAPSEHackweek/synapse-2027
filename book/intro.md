@@ -4,7 +4,7 @@
   <strong>SYN</strong>ergy and <strong>A</strong>nalysis across <strong>P</strong>latforms for <strong>S</strong>atellite <strong>E</strong>arth science
 </p>
 
-![banner](img/pace-banner-1.png)
+*insert blurb here*
 
 ```{admonition} Preparation
 :class: attention
@@ -31,7 +31,7 @@ Read more about the teams and results on our [projects] page.
 * Project Spreadsheets: {{ project_spreadsheets_url }}
 ```
 
-[logistics]: preliminary/what-to-expect
+[logistics]: preliminary/logistics
 [checklist]: preliminary/checklist
 [science]: presentations/lectures
 [code]: presentations/notebooks
