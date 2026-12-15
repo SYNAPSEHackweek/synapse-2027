@@ -2,7 +2,7 @@
 
 Below is a list of key missions to leverage as data sources for your project. 
 
-## PACE Mission
+## PACE
 
 The [Plankton, Aerosol, Cloud, ocean Ecosystem (PACE) mission](https://www.earthdata.nasa.gov/data/platforms/space-based-platforms/pace) advances Earth observation through hyperspectral ocean-color measurements and advanced polarimetric observations of atmospheric particles and clouds. Its innovative instrumentation enables scientists to distinguish different types of phytoplankton and characterize aerosols and cloud properties with greater detail than previous satellite missions. By observing the ocean and atmosphere together, PACE provides new insights into their interactions and their collective influence on Earth's climate system.
 
