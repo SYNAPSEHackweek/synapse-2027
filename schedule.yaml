@@ -1,7 +1,7 @@
 timezone: UTC -4 (Eastern Daylight Time)
 tabs:
 - title: Day 1
-  date: Sunday
+  date: Monday
   contents:
   - title: Breakfast
     #description: "@ True Grits"
@@ -58,7 +58,7 @@ tabs:
     leads:
     - Bob Ross
 - title: Day 2
-  date: Monday
+  date: Tuesday
   contents:
   - title: Breakfast
     description: "@ True Grits"
@@ -111,7 +111,7 @@ tabs:
     description: Fireside Chat with NASA Program Managers
     time: "18:30"
 - title: Day 3
-  date: Tuesday
+  date: Wednesday
   contents:
   - title: Breakfast
     description: "@ True Grits"
@@ -161,7 +161,7 @@ tabs:
     description: Crab Feast @ Patapsco Valley State Park
     time: "17:00"
 - title: Day 4
-  date: Wednesday
+  date: Thursday
   contents:
   - title: Breakfast
     description: "@ True Grits"
@@ -213,7 +213,7 @@ tabs:
     description: Nerd Nite
     time: "18:30"
 - title: Day 5
-  date: Thursday
+  date: Friday
   contents:
   - title: Breakfast
     description: "@ True Grits"
