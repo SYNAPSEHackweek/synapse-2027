@@ -38,8 +38,8 @@ tabs:
     #description: "@ True Grits"
     time: "12:00"
   - title: Group Projects
-    #description: Orientation & Project Pitches
-    #time: "13:00"
+    description: Orientation & Project Pitches
+    time: "13:00"
   - title: Break
     description: Coffee & Tea
     time: "14:30"
