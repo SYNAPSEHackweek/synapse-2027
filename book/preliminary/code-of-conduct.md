@@ -7,7 +7,7 @@ Guidelines to ensure we offer a hospitable and inclusive event and a list of res
 ## Overview
 
 The organizers of this event are dedicated to providing a harassment-free learning experience for everyone regardless of gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, race, ethnicity, age or religion.
-We do not tolerate harassment of participants in any form. Sexual language and imagery is not appropriate for any event venues in either in-person or virtual form, including the Slack workspace. Participants (including event volunteers and organizers) violating these rules may be sanctioned or expelled from the PACE Hackweek at the discretion of the organizers.
+We do not tolerate harassment of participants in any form. Sexual language and imagery is not appropriate for any event venues in either in-person or virtual form, including the Slack workspace. Participants (including event volunteers and organizers) violating these rules may be sanctioned or expelled from the SYNAPSE Hackweek at the discretion of the organizers.
 
 ## Definition of Harassment
 
@@ -30,9 +30,4 @@ We expect participants and instructors to act in ways that foster a supportive a
 
 Harassment and other code of conduct violations reduce the value of the event for everyone. If someone makes you or anyone else feel unsafe or unwelcome, please report it as soon as possible.
 
-If you feel comfortable contacting someone associated with our event, you may speak with one of the hackweek mentors in person, or send an e-mail to anna.windledipaola@nasa.gov.
-
-Additionally, you can:
-
-* Email ocb_news@whoi.edu to directly contact three Ocean Carbon and Biogeochemistry (OCB) project office staff members.
-* Submit an {{ '[anonymous incident report]({url})'.format(url=anon_reporting_url) }} to OCB.
+If you feel comfortable contacting someone associated with our event, you may speak with one of the hackweek mentors in person, or send an e-mail to andrea.m.portier@nasa.gov
